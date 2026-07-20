@@ -1,0 +1,12 @@
+# Sample timed script — picture lock
+# Format: START_SEC | cue text
+# video_dur example: 120
+
+0.0 | Hi everyone. Today is a short, simple routine.
+8.0 | We start with prep. Clean skin, light moisturizer.
+20.0 | Press it in. Do not rub hard.
+35.0 | Base next. Thin coverage only.
+55.0 | Blend with a sponge. Keep the skin looking like skin.
+80.0 | Soft color on the cheeks. Blend up.
+100.0 | Last check in the mirror. You are ready.
+110.0 | Thanks for watching. See you next time.

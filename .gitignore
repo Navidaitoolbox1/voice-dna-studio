@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.python-version
+
+# Media / local work (never commit user DNA)
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.webm
+*.mp4
+*.mkv
+!examples/**/*.gitkeep
+
+# Voice kits & jobs produced locally
+workspace/
+voices/
+jobs/
+chunks_*/
+*.lock
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Model caches (download on demand)
+.cache/
+models/

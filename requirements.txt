@@ -1,0 +1,14 @@
+# Core audio + scientific stack
+numpy>=1.24
+soundfile>=0.12
+scipy>=1.11
+
+# Optional: install torch/torchaudio with CUDA wheels first (see docs/setup.md)
+# torch
+# torchaudio
+
+# Optional TTS engine (English zero-shot clone)
+# chatterbox-tts
+
+# Optional STT for re-dub workflows
+# faster-whisper

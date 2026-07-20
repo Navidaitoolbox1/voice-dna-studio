@@ -1,0 +1,36 @@
+[project]
+name = "voice-dna-studio"
+version = "0.1.0"
+description = "Local voice DNA extract, identity lock, and zero-shot narration toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Navid Taheri" }
+]
+keywords = ["tts", "voice-clone", "chatterbox", "ffmpeg", "voice-dna", "narration"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+  "numpy>=1.24",
+  "soundfile>=0.12",
+  "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+tts = []
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+voice-dna = "voice_dna_studio.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["voice_dna_studio*"]

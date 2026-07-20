@@ -1,0 +1,15 @@
+# Sample beat script (English)
+
+Okay...
+
+Today we keep this simple.
+
+Short sentences.
+
+Clear pauses.
+
+Look - the goal is natural speech, not a document read.
+
+One idea per beat.
+
+End clean.
