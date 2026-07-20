@@ -8,6 +8,22 @@ Built by **Navid Taheri** for **[Navid AI ToolBox](https://github.com/Navidaitoo
 
 ---
 
+## Short description / توضیح کوتاه
+
+### English
+
+**Voice DNA Studio** is a free, local toolkit for turning a short clip of real speech (from a video, recording, or YouTube link) into a reusable “voice DNA” reference, locking that identity under versioned profiles (`Speaker-1`, `Speaker-2`, …), and generating natural narration with the same voice — either as spoken beats or as picture-timed cues with silence gaps for your own music.
+
+It is built for creators and teams who want **identity-safe** cloning on their own GPU: no cloud API key required for the core path, no bundled private samples, and no pitch/tempo tricks that make each sentence sound like a different person. Built by Navid Taheri for Navid AI ToolBox; open for everyone under MIT.
+
+### فارسی
+
+**Voice DNA Studio** یک جعبه‌ابزار رایگان و محلی است برای اینکه از یک تکه گفتار واقعی (ویدیو، فایل ضبط‌شده، یا لینک یوتیوب) یک «DNA صدا» تمیز بسازی، همان هویت را در پروفایل‌های نسخه‌دار قفل کنی (`Speaker-1`، `Speaker-2`، …) و بعد با همان صدا نریشن طبیعی بگیری — یا به‌صورت بیت‌های گفتاری، یا تایم‌شده روی تصویر با سکوت بین کارها تا خودت موزیک بگذاری.
+
+برای سازنده‌ها و تیم‌هایی است که می‌خواهند کلون صدا **هویت‌محور** و روی GPU خودشان باشد: مسیر اصلی بدون کلید API ابری، بدون سمپل شخصی داخل ریپو، و بدون بازی pitch/tempo که هر جمله را شبیه آدم دیگری کند. ساختهٔ نوید طاهری برای Navid AI ToolBox؛ با لایسنس MIT برای استفادهٔ همه.
+
+---
+
 ## What it does
 
 | Stage | Goal |
