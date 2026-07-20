@@ -34,3 +34,6 @@ Thumbs.db
 # Model caches (download on demand)
 .cache/
 models/
+
+.pytest_cache/
+*.egg-info/
