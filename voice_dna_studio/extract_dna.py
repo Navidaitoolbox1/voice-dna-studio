@@ -135,7 +135,7 @@ def extract_dna(
         "alternates": alts,
         "notes": [
             "Prefer pure single-speaker teaching speech; avoid music stingers.",
-            "Heavy loudnorm can flatten accent — peak norm only by default.",
+            "Heavy loudnorm can flatten accent - peak norm only by default.",
             "Primary clone prompts of ~10-16s often beat long dumps for identity.",
         ],
     }

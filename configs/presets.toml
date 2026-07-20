@@ -1,5 +1,5 @@
 # Example param presets (copy values into CLI flags or lock meta)
-# These are starting points — always A/B on your own DNA.
+# These are starting points - always A/B on your own DNA.
 
 [careful_stick]
 exaggeration = 0.36

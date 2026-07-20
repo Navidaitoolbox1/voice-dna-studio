@@ -1,4 +1,4 @@
-# Sample timed script — picture lock
+# Sample timed script - picture lock
 # Format: START_SEC | cue text
 # video_dur example: 120
 

@@ -2,25 +2,17 @@
 
 **Local voice DNA extraction, identity lock, and zero-shot narration.**
 
-Built by **Navid Taheri** for **[Navid AI ToolBox](https://github.com/Navidaitoolbox1)** — free for anyone to use and extend.
+Built by **Navid Taheri** for **[Navid AI ToolBox](https://github.com/Navidaitoolbox1)** - free for anyone to use and extend.
 
 > This repository contains **no personal voice samples**, no client media, and no machine-specific absolute paths. You bring your own reference audio.
 
 ---
 
-## Short description / توضیح کوتاه
+## Short description
 
-### English
-
-**Voice DNA Studio** is a free, local toolkit for turning a short clip of real speech (from a video, recording, or YouTube link) into a reusable “voice DNA” reference, locking that identity under versioned profiles (`Speaker-1`, `Speaker-2`, …), and generating natural narration with the same voice — either as spoken beats or as picture-timed cues with silence gaps for your own music.
+**Voice DNA Studio** is a free, local toolkit for turning a short clip of real speech (from a video, recording, or YouTube link) into a reusable "voice DNA" reference, locking that identity under versioned profiles (`Speaker-1`, `Speaker-2`, ...), and generating natural narration with the same voice - either as spoken beats or as picture-timed cues with silence gaps for your own music.
 
 It is built for creators and teams who want **identity-safe** cloning on their own GPU: no cloud API key required for the core path, no bundled private samples, and no pitch/tempo tricks that make each sentence sound like a different person. Built by Navid Taheri for Navid AI ToolBox; open for everyone under MIT.
-
-### فارسی
-
-**Voice DNA Studio** یک جعبه‌ابزار رایگان و محلی است برای اینکه از یک تکه گفتار واقعی (ویدیو، فایل ضبط‌شده، یا لینک یوتیوب) یک «DNA صدا» تمیز بسازی، همان هویت را در پروفایل‌های نسخه‌دار قفل کنی (`Speaker-1`، `Speaker-2`، …) و بعد با همان صدا نریشن طبیعی بگیری — یا به‌صورت بیت‌های گفتاری، یا تایم‌شده روی تصویر با سکوت بین کارها تا خودت موزیک بگذاری.
-
-برای سازنده‌ها و تیم‌هایی است که می‌خواهند کلون صدا **هویت‌محور** و روی GPU خودشان باشد: مسیر اصلی بدون کلید API ابری، بدون سمپل شخصی داخل ریپو، و بدون بازی pitch/tempo که هر جمله را شبیه آدم دیگری کند. ساختهٔ نوید طاهری برای Navid AI ToolBox؛ با لایسنس MIT برای استفادهٔ همه.
 
 ---
 
@@ -28,9 +20,9 @@ It is built for creators and teams who want **identity-safe** cloning on their o
 
 | Stage | Goal |
 |-------|------|
-| **1. Extract DNA** | From a local video/audio file or YouTube URL → clean mono 24 kHz clone prompt (~10–16 s pure speech) |
-| **2. Identity A/B** | Same test line × ref windows × `(exaggeration, cfg_weight, temperature)` grid; rank spectral + F0 proxies |
-| **3. Version lock** | Freeze `Speaker-1`, `Speaker-2`, … — **never overwrite** a lock |
+| **1. Extract DNA** | From a local video/audio file or YouTube URL -> clean mono 24 kHz clone prompt (~10-16 s pure speech) |
+| **2. Identity A/B** | Same test line x ref windows x `(exaggeration, cfg_weight, temperature)` grid; rank spectral + F0 proxies |
+| **3. Version lock** | Freeze `Speaker-1`, `Speaker-2`, ... - **never overwrite** a lock |
 | **4. Narrate** | Beat-based natural VO **or** picture-timed cues with intentional silence (user adds music) |
 
 Engine target: **[Chatterbox TTS](https://github.com/resemble-ai/chatterbox)** (local CUDA). Design rules stay valid if you swap engines.
@@ -40,9 +32,9 @@ Engine target: **[Chatterbox TTS](https://github.com/resemble-ai/chatterbox)** (
 ## Identity rules (non-negotiable)
 
 1. **Voice identity first.** Same speaker throughout a job.
-2. **No pitch / tempo / “proximity” stacks** that make each beat sound like a different person.
+2. **No pitch / tempo / "proximity" stacks** that make each beat sound like a different person.
 3. **Dynamics = volume only** when emphasis is needed.
-4. **Version locks.** New experiment → new folder (`Name-2`), never mutate `Name-1`.
+4. **Version locks.** New experiment -> new folder (`Name-2`), never mutate `Name-1`.
 5. Prefer **soft high-pass + peak norm** on refs. Heavy loudnorm can flatten accent/timbre.
 
 ---
@@ -142,7 +134,7 @@ python -m voice_dna_studio narrate \
   --exaggeration 0.36 --cfg-weight 0.62 --temperature 0.58
 ```
 
-Interrupted? Re-run the same command — contiguous chunks resume automatically.
+Interrupted? Re-run the same command - contiguous chunks resume automatically.
 
 ### Narrate (picture-timed + silence)
 
@@ -213,7 +205,7 @@ Copy into your agent skills directory, or point the agent at this repo.
 
 ## Design notes
 
-- **Short clean DNA (10–16 s)** often locks identity better than a 40 s noisy dump.
+- **Short clean DNA (10-16 s)** often locks identity better than a 40 s noisy dump.
 - Higher `cfg_weight` + lower `temperature` + moderate-low `exaggeration` usually sticks closer to the prompt for careful teaching voices.
 - Male YouTube punch vs soft instructional tone need **different oralized scripts**, not just different gain.
 - Long CUDA jobs: free VRAM before load; use resume chunks; do not delete chunks until the job is fully stitched.
@@ -227,7 +219,7 @@ More detail: `docs/identity-lock.md`, `docs/timed-picturelock.md`, `docs/setup.m
 ```text
 Voice DNA Studio
 Built by Navid Taheri for Navid AI ToolBox
-MIT License — see LICENSE and NOTICE
+MIT License - see LICENSE and NOTICE
 ```
 
 Third parties may use this software freely under MIT. Please keep the license and NOTICE when redistributing.
@@ -238,14 +230,14 @@ Third parties may use this software freely under MIT. Please keep the license an
 
 - Voice cloning can be misused. Only clone voices you own or have explicit permission to use.
 - You are responsible for compliance with local law, platform ToS, and personality/publicity rights.
-- Zero-shot clones are approximate. This toolkit optimizes identity stickiness; it does not claim biometric verification or “99% DNA match” guarantees.
+- Zero-shot clones are approximate. This toolkit optimizes identity stickiness; it does not claim biometric verification or "99% DNA match" guarantees.
 
 ---
 
 ## Roadmap ideas
 
 - [ ] Optional content-aware volume-peaks remix (gain only)
-- [ ] Faster-Whisper re-dub helper (source A/V → oralized script)
+- [ ] Faster-Whisper re-dub helper (source A/V -> oralized script)
 - [ ] Multilingual engine adapters behind the same lock format
 - [ ] Simple web UI for non-terminal users
 

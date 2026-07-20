@@ -1,4 +1,4 @@
-"""Identity A/B: same line across refs × param grid; rank by spectral + F0 proxies."""
+"""Identity A/B: same line across refs x param grid; rank by spectral + F0 proxies."""
 from __future__ import annotations
 
 import argparse

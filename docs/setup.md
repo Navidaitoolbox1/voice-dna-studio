@@ -2,9 +2,9 @@
 
 ## System packages
 
-- **ffmpeg** — decode/encode, mono 24 kHz prep  
-- **yt-dlp** — optional YouTube audio pull  
-- **NVIDIA driver + CUDA** — recommended for Chatterbox
+- **ffmpeg** - decode/encode, mono 24 kHz prep  
+- **yt-dlp** - optional YouTube audio pull  
+- **NVIDIA driver + CUDA** - recommended for Chatterbox
 
 ### Windows (example)
 

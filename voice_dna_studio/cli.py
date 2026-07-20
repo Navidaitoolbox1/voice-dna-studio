@@ -8,12 +8,12 @@ def main(argv: list[str] | None = None) -> int:
     argv = list(sys.argv[1:] if argv is None else argv)
     if not argv or argv[0] in {"-h", "--help"}:
         print(
-            """Voice DNA Studio — local voice DNA extract + identity lock + narration
+            """Voice DNA Studio - local voice DNA extract + identity lock + narration
 
 Subcommands:
   extract     Extract DNA ref from local media or YouTube
   lock        Freeze a versioned profile lock (Name-1, Name-2, ...)
-  ab          A/B refs × param grid; rank identity scores
+  ab          A/B refs x param grid; rank identity scores
   narrate     Generate beat or picture-timed narration
 
 Examples:

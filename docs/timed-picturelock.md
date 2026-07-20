@@ -6,7 +6,7 @@ For videos that already have action (tutorials, silent demos, makeup, craft):
 
 - Match on-screen actions and **full video duration**
 - **Silence while work happens**; editor adds music later
-- “Audio only” delivery is common — do not force video remux unless asked
+- "Audio only" delivery is common - do not force video remux unless asked
 
 ## Script format
 
@@ -25,11 +25,11 @@ Rules:
 
 ## Placement rules
 
-1. Generate each cue’s sentences as units (`u_000.wav`, …) with resume.
+1. Generate each cue's sentences as units (`u_000.wav`, ...) with resume.
 2. Concatenate sentences inside a cue with ~0.2 s internal gaps.
 3. Place each cue block at `target_start` on a zeroed timeline of length `video_dur`.
 4. If speech overruns into the next cue, **push** the next start (min gap ~0.15 s).
-5. **Never** pitch/tempo stretch speech to fill space — use silence.
+5. **Never** pitch/tempo stretch speech to fill space - use silence.
 
 ## Outputs
 

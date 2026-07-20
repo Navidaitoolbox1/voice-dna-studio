@@ -1,6 +1,6 @@
 ---
 name: voice-dna-narrate
-description: "Generate local zero-shot narration from a locked voice DNA ref — beat mode or picture-timed cues with silence. Identity-safe (no pitch/tempo stacks). Part of Voice DNA Studio by Navid Taheri / Navid AI ToolBox."
+description: "Generate local zero-shot narration from a locked voice DNA ref - beat mode or picture-timed cues with silence. Identity-safe (no pitch/tempo stacks). Part of Voice DNA Studio by Navid Taheri / Navid AI ToolBox."
 ---
 
 # Voice DNA Narrate (public skill)
@@ -17,7 +17,7 @@ Use when the user has a **locked DNA ref** and wants spoken VO:
 3. **No** pitch, tempo, or proximity character FX.
 4. Emphasis = optional later **volume** rides only.
 5. Resume from chunk files after interrupt; do not wipe chunks mid-job.
-6. Separate `chunks_<job>/` per job/speaker — never mix.
+6. Separate `chunks_<job>/` per job/speaker - never mix.
 
 ## Beat mode
 
@@ -57,7 +57,7 @@ python -m voice_dna_studio narrate \
 Rules:
 
 - Place speech at action starts; **silence** while work happens
-- If overrun, push next cue — never time-stretch speech
+- If overrun, push next cue - never time-stretch speech
 - Deliver audio duration ≈ video duration + cue map
 
 ## Long runs

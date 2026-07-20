@@ -22,7 +22,7 @@ def patch_watermarker() -> None:
 
 
 def split_beats(text: str) -> list[str]:
-    """Blank-line thought blocks → beats; also split long paragraphs on sentence ends."""
+    """Blank-line thought blocks -> beats; also split long paragraphs on sentence ends."""
     blocks = re.split(r"\n\s*\n", text.strip())
     beats: list[str] = []
     for b in blocks:

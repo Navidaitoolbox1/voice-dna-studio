@@ -1,4 +1,4 @@
-"""Versioned voice kit lock (Name-1, Name-2, ...) — no overwrite of prior locks."""
+"""Versioned voice kit lock (Name-1, Name-2, ...) - no overwrite of prior locks."""
 from __future__ import annotations
 
 import argparse

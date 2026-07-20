@@ -8,7 +8,7 @@ description: "Extract voice DNA from video/audio/YouTube, run identity A/B, and 
 Use this skill when the user wants to:
 
 - pull a **clean clone reference** from a video, recording, or YouTube URL
-- **A/B** refs × Chatterbox params for identity stickiness
+- **A/B** refs x Chatterbox params for identity stickiness
 - **freeze** a versioned lock (`Name-1`) without overwriting prior locks
 
 ## Repo / package
@@ -25,9 +25,9 @@ Set `VOICE_DNA_ROOT` to the repo path, or `cd` there before commands.
 ## Hard rules
 
 1. Never commit real DNA audio.
-2. Never overwrite `voices/<slug>/<Name-N>/` — bump version instead.
+2. Never overwrite `voices/<slug>/<Name-N>/` - bump version instead.
 3. Prefer soft HP + peak norm; avoid heavy loudnorm as default.
-4. Primary DNA window ~10–16 s pure single-speaker speech.
+4. Primary DNA window ~10-16 s pure single-speaker speech.
 5. No personal absolute paths in docs or defaults.
 
 ## Workflow
@@ -85,6 +85,6 @@ python -m voice_dna_studio lock \
 
 ## Anti-patterns
 
-- Shipping generic “female/male” knobs as final without A/B when identity was demanded
+- Shipping generic "female/male" knobs as final without A/B when identity was demanded
 - Overwriting locks
 - Putting user home directories or private sample names into the public skill text
